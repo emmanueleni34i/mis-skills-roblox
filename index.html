@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Mis skills de Roblox</title>
+<meta name="description" content="Nueve skills para crear juegos de Roblox: mapas, combate, personajes, sistemas, pruebas, tráilers, poderes, golpes y cinemáticas de jefes, con sus videos.">
+<meta property="og:title" content="Nueve skills para crear juegos de Roblox">
+<meta property="og:description" content="Nueve skills para crear juegos de Roblox: mapas, combate, personajes, sistemas, pruebas, tráilers, poderes, golpes y cinemáticas de jefes, con sus videos.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l8.5 18 19.5 2.500-14.300 13.500 3.800 19.500L32 48l-17.500 9.500 3.800-19.500L4 24.500 23.500 22z' fill='%23ffd12e' stroke='%231f1147' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@700;900&display=swap">
+<style>
+/* Una sola paleta, de día, en los dos temas. Cada skill pone su color en --c */
+:root{color-scheme:light;--tinta:#1f1147;--papel:#fff;--sol:#ffd12e;--cielo:#39b8f2;--titulo:"Fredoka","Arial Rounded MT Bold",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--cielo);color:var(--tinta);font:700 17px/1.5 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--titulo);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.6vw,60px);color:var(--papel);-webkit-text-stroke:10px var(--tinta);paint-order:stroke fill}
+h2{font-size:clamp(32px,4.4vw,50px)}
+h3{font-size:24px}
+p{margin:0}
+img,video{display:block;max-width:100%}
+.band{padding:clamp(34px,5vw,68px) max(16px,calc((100vw - 1240px)/2),4vw)}
+a:focus-visible,button:focus-visible,video:focus-visible,.fotos:focus-visible{outline:4px solid var(--papel);outline-offset:3px;box-shadow:0 0 0 4px var(--tinta)}
+
+/* portada */
+.portada{text-align:center;padding:clamp(22px,3vw,38px) 16px 20px}
+.portada p{max-width:46ch;margin:12px auto 0;font-size:clamp(17px,1.6vw,20px);font-weight:900}
+.foto{width:100%;height:clamp(250px,50vw,600px);object-fit:cover;object-position:50% 45%;border-block:6px solid var(--tinta)}
+
+/* las nueve puertas */
+.puertas{background:var(--sol);padding-block:clamp(26px,3.4vw,44px)}
+.puertas nav{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:12px;margin-top:22px}
+.puertas a{display:block;color:var(--tinta);text-decoration:none;text-align:center;font:700 16px/1.15 var(--titulo)}
+.puertas i{display:block;aspect-ratio:4/5;border:5px solid var(--tinta);border-radius:999px 999px 12px 12px;background:var(--c) center/cover;margin-bottom:8px;transition:transform .15s}
+.puertas a:hover i{transform:translateY(-6px)}
+
+/* resumen */
+.resumen{display:grid;gap:24px;align-items:center}
+.resumen p{margin-top:12px;max-width:44ch}
+
+/* cada skill */
+.skill{background:var(--c);border-top:6px solid var(--tinta)}
+.skill header{display:flex;gap:16px;align-items:center}
+.num{flex:none;display:grid;place-items:center;width:68px;height:68px;border:5px solid var(--tinta);border-radius:20px;background:var(--papel);font:700 32px/1 var(--titulo)}
+.lema{margin:12px 0 22px;font-size:19px;max-width:62ch}
+.dos{display:grid;gap:22px;align-items:start}
+.cine video,.cine>img,.resumen video{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--tinta);border:5px solid var(--tinta);border-radius:22px}
+.tv{position:relative}
+.ver{position:absolute;inset:0;margin:auto;width:92px;height:92px;border-width:5px;border-radius:50%;background:var(--sol);display:grid;place-items:center;transition:transform .15s}
+.ver:hover{transform:scale(1.08)}
+.ver svg{width:42px;height:42px;fill:var(--tinta);margin-left:6px}
+.cine h3{margin:16px 0 8px;font-size:18px}
+.saltos{display:flex;flex-wrap:wrap;gap:8px}
+button{font:900 16px/1.2 "Nunito",system-ui,sans-serif;color:var(--tinta);background:var(--papel);border:3px solid var(--tinta);cursor:pointer}
+.saltos button{min-height:44px;padding:6px 15px;border-radius:999px}
+button:hover,.saltos .va{background:var(--sol)}
+.hace{background:var(--papel);border:5px solid var(--tinta);border-radius:22px;padding:20px 22px 22px}
+.hace ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:11px}
+.hace li{position:relative;padding-left:34px;line-height:1.35}
+.hace li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border:3px solid var(--tinta);border-radius:7px;background:var(--c)}
+.hace li::after{content:"";position:absolute;left:7px;top:4px;width:6px;height:11px;border:solid var(--tinta);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:30px 0 12px}
+.barra div{display:flex;gap:8px;flex:none}
+.barra button{width:48px;height:48px;border-radius:14px;display:grid;place-items:center}
+.barra svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.fotos{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 12px;scrollbar-color:var(--tinta) transparent}
+figure{flex:0 0 min(82vw,390px);margin:0;scroll-snap-align:start}
+figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--papel);border:5px solid var(--tinta);border-radius:18px}
+figcaption{margin-top:8px;font-weight:900;line-height:1.3}
+
+footer{background:var(--tinta);color:var(--papel);display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer p{max-width:64ch}
+footer a{flex:none;color:var(--tinta);background:var(--sol);font:700 18px/1 var(--titulo);text-decoration:none;padding:15px 22px;border-radius:14px}
+
+@media(min-width:900px){
+.dos{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px}
+.skill:nth-of-type(even) .dos{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
+.skill:nth-of-type(even) .hace{order:-1}
+.resumen{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:40px}
+}
+@media(max-width:899px){.puertas nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:560px){.puertas nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}.puertas a{font-size:15px}.num{width:56px;height:56px;font-size:27px;border-radius:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.puertas i,.ver{transition:none}}
+</style></head><body>
+
+<div class="portada" id="inicio">
+<h1>Nueve skills para crear juegos de Roblox</h1>
+<p>Mapas, personajes, poderes, jefes y todo lo que lleva un juego. Mira qué sabe hacer cada una.</p>
+</div>
+<img class="foto" src="i/portada.webp" width="1426" height="806" alt="Plaza de bloques con la palabra SKILLS en letras gigantes, una torre con estrella, globos y las puertas de colores de cada skill">
+
+<div class="band puertas">
+<h2>Elige una puerta</h2>
+<nav id="puertas" aria-label="Las nueve skills"></nav>
+</div>
+
+<div class="band resumen">
+<div><h2>Lo mejor, en medio minuto</h2><p>Un poco de todas: el castillo, el jefe del volcán, los tajos, el dragón y la entrada del jefe. Los videos no llevan sonido.</p></div>
+<div class="tv"><video controls muted playsinline preload="none" poster="i/p00.webp" src="v/00.mp4" aria-label="Resumen de las skills"></video></div>
+</div>
+
+<main id="skills"></main>
+
+<footer class="band">
+<p>Todo está hecho con Roblox Studio y Blender. Los golpes y partículas usan el plugin VFX Forge y paquetes de partículas de la comunidad de Roblox.</p>
+<a href="#inicio">Volver arriba</a>
+</footer>
+
+<script>
+{
+// Una entrada por skill. momentos: [segundo del video, nombre]. fotos: [archivo, pie]
+const S=[
+{id:'mapas',n:'01',c:'#7be04b',t:'Mapas y criaturas',puerta:'01a',lema:'Construye mundos enteros a color, y los animales y bestias que viven en ellos.',
+ momentos:[[0,'Nueve biomas'],[13.6,'Ocho lugares enormes'],[27.6,'Musgaroc camina'],[33.2,'Su rugido']],
+ hace:['Mapas, islas y lobbies con cielos pintados','Pasillos por biomas: cada zona con su cielo y su clima','Lugares enormes: castillo, volcán, molino, torre del reloj, portal, isla flotante','Edificios, terreno, árboles y vehículos','Animales, dragones y mascotas','Criaturas de hojas, cristal o roca, con huesos para caminar y rugir','Mutaciones de color de una misma criatura','Arreglar un mapa que se ve plano, vacío o feo'],
+ fotos:[['01a','El Valle de Cristal desde el aire'],['01b','Musgaroc paseando por su plaza'],['01c','La misma bestia, en mutación rosa'],['01d','Llegada al valle, con cartel y globos'],['01e','Musgaroc en versión de otoño']]},
+{id:'combate',n:'02',c:'#ffab2e',t:'Combate y armas',puerta:'02b',lema:'Anima peleas en las que el golpe toca de verdad, y crea el arma que lo da.',
+ momentos:[[0,'Espada Ascua'],[7,'Combo de tajos'],[8.5,'Golpe pesado'],[10,'Rueda de filo'],[13.1,'Otro ángulo']],
+ hace:['Combos, tajos, golpes pesados y saltos con giro','Contacto medido cuadro a cuadro entre el arma y el rival','Espadas, hachas y otras armas con contorno, brillo y cintas','Ciclos de caminar y de reposo','Personajes R6 y R15','Pasar el movimiento de un video a un personaje de Roblox','Texturas y pintura de modelos','Música y efectos de sonido a tiempo con el golpe'],
+ fotos:[['02a','Golpe pesado contra el guerrero azul'],['02b','La Espada Ascua, de cerca'],['02c','Tajo del combo'],['02d','El valle de otoño con su arena'],['02e','Entrada a la zona de combate']]},
+{id:'personajes',n:'03',c:'#ff8064',t:'Personajes',puerta:'03b',lema:'Crea personajes originales en Blender y los lleva a Roblox con vida propia.',
+ momentos:[[0,'El Campanero'],[8.1,'El Arponero de la Niebla']],
+ hace:['Jefes grandes de bloques, con dedos y mandíbula que se mueven','Guerreros con músculo, pelo y ropa por tiras','Zombis, magos, aldeanos y otros personajes de bloques','Objetos vivos: comida, aparatos y juguetes con cara, brazos y zapatos','Animaciones de reposo, rugido y golpe','Versiones de color de un mismo personaje','Presentación en mesa giratoria con su cartel','Paso a Roblox Studio con escala y texturas comprobadas'],
+ fotos:[['03a','El Campanero, junto a su volcán'],['03b','El Arponero de la Niebla, delante de su barco'],['03c','Un objeto vivo que saluda'],['03d','El Campanero ruge en versión violeta'],['03e','Su cara y su golpe, en Blender'],['03f','La costa helada del Arponero']]},
+{id:'sistemas',n:'04',c:'#ff93cf',t:'Sistemas y premios',puerta:'04c',lema:'Programa lo que hace que un juego enganche: suerte, premios, tienda, misiones y progreso.',
+ momentos:[[0,'Tirada con dados'],[4.9,'Huevo con probabilidad'],[9.2,'Sale El Campanero'],[12.6,'Segunda tirada'],[21.8,'Sale Musgaroc']],
+ hace:['Tiradas de suerte con dados y huevos','Revelación del premio con su probabilidad a la vista','Tienda, mochila, misiones y ajustes','Progreso que se guarda al salir y volver','Botones de poder con tiempo de espera','Monturas voladoras','Combate y personajes con los que hablar','Pantallas de carga, avisos de tecla y carteles','El servidor decide los premios, no el jugador'],
+ fotos:[['04a','Premio gordo: El Campanero colosal'],['04b','Los dados multiplican la suerte'],['04c','La feria de los premios'],['04d','Pantalla de carga a color'],['04e','Entrada a la feria']]},
+{id:'pruebas',n:'05',c:'#5fd3ff',t:'Pruebas y rendimiento',puerta:'05b',lema:'Juega, mide y arregla antes de que lo sufra quien va a jugar. Esta no lleva video: su trabajo es que todo vaya fino.',
+ momentos:[],
+ hace:['Partidas de prueba de principio a fin','Encontrar un fallo, repetirlo y dar con la causa','Medir fluidez, tirones, memoria y tiempo de carga','Pruebas de carga, para ver cuánto aguanta un mapa','Controles de teclado, mando y táctil','Guardado y partidas con varios jugadores','Revisar poderes, jefes y cinemáticas cuadro a cuadro','Informe de lo medido, antes y después'],
+ fotos:[['05b','El robot que revisa el juego'],['05c','Prueba de carga con 200 bolas a la vez'],['05d','Las bolas, cayendo'],['05e','Entrada a la zona de pruebas']]},
+{id:'lanzamiento',n:'06',c:'#38dcc4',t:'Tráilers y lanzamiento',puerta:'06e',lema:'Prepara todo lo que hace falta para sacar un juego y que la gente quiera entrar.',
+ momentos:[[0,'Tráiler de nueve zonas'],[12.1,'El mismo, para teléfono']],
+ hace:['Tráiler de «una zona por segundo»','Versión horizontal y versión vertical para teléfono','Iconos que se entienden en pequeño','Miniaturas hechas con imágenes reales del juego','Ficha del juego en dos idiomas','Plan de salida de cuatro semanas','Medir si la gente vuelve y qué mejorar','Anuncios y actualizaciones con el juego ya abierto'],
+ fotos:[['06a','Tráiler: Castillo de Nieve'],['06b','Tráiler: Templo de Arena'],['06c','La versión vertical, dentro de una cinta de cine'],['06d','La isla de los tráilers desde el aire'],['06e','Tráiler: Pradera'],['06f','Alfombra roja hasta la pantalla']]},
+{id:'poderes',n:'07',c:'#b79bff',t:'Poderes y efectos',puerta:'07d',lema:'Los poderes grandes: los que llenan la pantalla y se recuerdan.',
+ momentos:[[0,'Agujero negro'],[7,'Dragón del cielo'],[15,'Catedral carmesí'],[23.6,'Jardín del abismo'],[29.3,'Portal estelar'],[32.8,'Media luna y cadenas'],[36.7,'Columna de luz']],
+ hace:['Agujero negro, dragón, catedral, tentáculos, portal, cadenas y columna de luz','Hielo, fuego y tajos animados en Blender','Meteoro, estallido de pétalos, carga eléctrica y furia de la tierra','Curación y rayo entre dos puntos','Texturas y modelos propios, hechos por código o en Blender','Recrear el estilo de un efecto a partir de un video','Cámara de película para quien lanza el poder','Botones y ajustes para teléfono'],
+ fotos:[['07a','Hielo'],['07b','Fuego'],['07d','Dragón del cielo'],['07e','Estallido de pétalos'],['07h','Furia de la tierra'],['07f','Columna de luz'],['07g','Agujero negro'],['07i','Jardín del abismo'],['07c','Tajo']]},
+{id:'golpes',n:'08',c:'#ffc861',t:'Golpes e impactos',puerta:'08a',lema:'Los efectos de cada pelea: que el golpe se vea, se entienda y se sienta.',
+ momentos:[[0,'Estrella con cintas'],[3.2,'Orbes que rompen rocas'],[8.4,'Puño con eco'],[10.5,'Aura y lanza de luz'],[13.9,'Tajos']],
+ hace:['Tajos, puñetazos e impactos','Orbes y proyectiles','Auras y cintas que rodean al personaje','Sellos en el suelo y haces de luz','Explosiones, agua, magia y portales','Cada golpe por fases: carga, contacto, estallido y restos','Galería de texturas para elegir mirando','Corregir el ritmo, el color o el brillo de un efecto'],
+ fotos:[['08a','Estrella con cintas, a plena luz'],['08c','Puño con eco, en el contacto'],['08b','Orbes contra las rocas'],['08d','Aura y lanza de luz'],['08e','El cañón de los golpes']]},
+{id:'cinematicas',n:'09',c:'#ff86a3',t:'Cinemáticas de jefes',puerta:'09a',lema:'Convierte los grandes momentos en cine, sin salir del juego.',
+ momentos:[[0,'Entrada del jefe'],[8.7,'Despertar'],[19.5,'Dos orbes que se unen'],[31,'Ráfaga y corte final'],[38.9,'Combo en el aire'],[48.6,'Pantalla cortada']],
+ hace:['Entradas de jefe con su título y su barra de vida','Poderes definitivos y transformaciones','Remates de espada y peleas en el aire','Cambios de mundo y tajos que parten la pantalla','Cámara lenta y cuadros de impacto','Botón para saltar la escena','Al terminar devuelve la cámara y los controles','Versión corta para cuando se repite'],
+ fotos:[['09a','Musgaroc entra en la arena'],['09b','Dos orbes a punto de unirse'],['09c','Despertar: Vigilia'],['09d','La puerta de la calavera'],['09e','Combo en el aire'],['09f','El camino a la arena']]}
+];
+const $=i=>document.getElementById(i);
+const flecha=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+$('puertas').innerHTML=S.map(s=>`<a href="#${s.id}" style="--c:${s.c}"><i style="background-image:url(i/${s.puerta}.webp)"></i>${s.t}</a>`).join('');
+$('skills').innerHTML=S.map(s=>`<section class="band skill" id="${s.id}" style="--c:${s.c}">
+<header><span class="num">${s.n}</span><h2>${s.t}</h2></header>
+<p class="lema">${s.lema}</p>
+<div class="dos"><div class="cine">${s.momentos.length?
+`<div class="tv"><video controls muted playsinline preload="none" poster="i/p${s.n}.webp" src="v/${s.n}.mp4" aria-label="Video de ${s.t}"></video></div>
+<h3>Salta a un momento</h3><div class="saltos">${s.momentos.map(m=>`<button type="button" data-t="${m[0]}">${m[1]}</button>`).join('')}</div>`:
+`<img src="i/05a.webp" alt="Panel de revisión de un mapa: 59 cuadros por segundo y todo aprobado">`}</div>
+<div class="hace"><h3>Lo que sabe hacer</h3><ul>${s.hace.map(h=>`<li>${h}</li>`).join('')}</ul></div></div>
+<div class="barra"><h3>Galería</h3><div><button type="button" data-d="-1" aria-label="Imágenes anteriores">${flecha('M15 5l-7 7 7 7')}</button><button type="button" data-d="1" aria-label="Más imágenes">${flecha('M9 5l7 7-7 7')}</button></div></div>
+<div class="fotos" tabindex="0" role="group" aria-label="Galería de ${s.t}">${s.fotos.map(f=>`<figure><img src="i/${f[0]}.webp" width="960" height="540" loading="lazy" alt="${f[1]}"><figcaption>${f[1]}</figcaption></figure>`).join('')}</div>
+</section>`).join('');
+
+const videos=[...document.querySelectorAll('video')];
+document.addEventListener('play',e=>{for(const v of videos)if(v!==e.target)v.pause()},true);
+for(const v of videos){
+  // el botón grande tapa los controles hasta la primera reproducción
+  const ver=document.createElement('button');
+  ver.type='button';ver.className='ver';ver.setAttribute('aria-label','Reproducir: '+v.getAttribute('aria-label'));
+  ver.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>';
+  v.controls=false;v.after(ver);
+  ver.addEventListener('click',()=>{v.play().catch(()=>{});v.controls=true;v.focus({preventScroll:true})});
+  v.addEventListener('play',()=>{ver.remove();v.controls=true},{once:true});
+  const bs=[...v.closest('.tv').parentElement.querySelectorAll('.saltos button')];
+  v.addEventListener('timeupdate',()=>{let k=-1;bs.forEach((b,i)=>{if(v.currentTime+.05>=+b.dataset.t)k=i});bs.forEach((b,i)=>b.classList.toggle('va',i===k))});
+  bs.forEach(b=>b.addEventListener('click',()=>{
+    const t=+b.dataset.t;
+    const ir=async()=>{
+      const s=v.seekable;
+      // si el servidor no deja adelantar, baja el video entero y salta dentro de él
+      if(t&&!v.src.startsWith('blob:')&&!(s.length&&s.end(s.length-1)>=t)){
+        try{const r=await fetch(v.src);if(r.ok){const u=URL.createObjectURL(await r.blob());await new Promise(ok=>{v.addEventListener('loadedmetadata',ok,{once:true});v.src=u;v.load()})}}catch{}
+      }
+      v.currentTime=t;v.play().catch(()=>{});
+    };
+    if(v.readyState)ir();else{v.addEventListener('loadedmetadata',ir,{once:true});v.preload='auto';v.load()}
+    if(v.getBoundingClientRect().top<0)v.scrollIntoView();
+  }));
+}
+for(const g of document.querySelectorAll('.fotos')){
+  const paso=d=>g.scrollBy({left:d*(g.firstElementChild.offsetWidth+16),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  g.previousElementSibling.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>paso(+b.dataset.d)));
+  g.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();paso(d)}});
+}
+if(location.hash.length>1)$(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+</body></html>
