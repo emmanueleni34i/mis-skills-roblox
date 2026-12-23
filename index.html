@@ -5,6 +5,11 @@
 <meta property="og:title" content="Nueve skills para crear juegos de Roblox">
 <meta property="og:description" content="Nueve skills para crear juegos de Roblox: mapas, combate, personajes, sistemas, pruebas, tráilers, poderes, golpes y cinemáticas de jefes, con sus videos.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://emmanueleni34i.github.io/mis-skills-roblox/">
+<meta property="og:image" content="https://emmanueleni34i.github.io/mis-skills-roblox/i/enlace.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l8.5 18 19.5 2.500-14.300 13.500 3.800 19.500L32 48l-17.500 9.500 3.800-19.500L4 24.500 23.500 22z' fill='%23ffd12e' stroke='%231f1147' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -163,6 +168,9 @@ $('skills').innerHTML=S.map(s=>`<section class="band skill" id="${s.id}" style="
 <div class="barra"><h3>Galería</h3><div><button type="button" data-d="-1" aria-label="Imágenes anteriores">${flecha('M15 5l-7 7 7 7')}</button><button type="button" data-d="1" aria-label="Más imágenes">${flecha('M9 5l7 7-7 7')}</button></div></div>
 <div class="fotos" tabindex="0" role="group" aria-label="Galería de ${s.t}">${s.fotos.map(f=>`<figure><img src="i/${f[0]}.webp" width="960" height="540" loading="lazy" alt="${f[1]}"><figcaption>${f[1]}</figcaption></figure>`).join('')}</div>
 </section>`).join('');
+
+// una foto que falle al cargar se vuelve a pedir, hasta tres veces
+for(const m of document.querySelectorAll('img')){const u=m.getAttribute('src');let n=0;m.addEventListener('error',()=>{if(n++<3)setTimeout(()=>{m.src=u+'?r='+n},1200*n)})}
 
 const videos=[...document.querySelectorAll('video')];
 document.addEventListener('play',e=>{for(const v of videos)if(v!==e.target)v.pause()},true);
